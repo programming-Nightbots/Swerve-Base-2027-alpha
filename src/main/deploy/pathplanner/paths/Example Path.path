@@ -16,16 +16,16 @@
     },
     {
       "anchor": {
-        "x": 4.0,
-        "y": 6.0
+        "x": 7.493680456490727,
+        "y": 6.629201141226819
       },
       "prevControl": {
-        "x": 3.0,
-        "y": 6.0
+        "x": 2.9004564907275316,
+        "y": 4.326119828815978
       },
       "nextControl": null,
       "isLocked": false,
-      "linkedName": null
+      "linkedName": "First  aprt aend"
     }
   ],
   "rotationTargets": [],
@@ -42,7 +42,7 @@
   },
   "goalEndState": {
     "velocity": 0,
-    "rotation": 0.0
+    "rotation": -61.38954033403471
   },
   "reversed": false,
   "folder": null,
