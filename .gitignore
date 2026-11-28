@@ -185,3 +185,6 @@ compile_commands.json
 
 # Eclipse generated file for annotation processors
 .factorypath
+
+# Personal Claude Code settings (each computer keeps its own)
+.claude/settings.local.json
