@@ -24,6 +24,7 @@ final public class DriverButtons {
 
         driverXbox.b().whileTrue(robot.swerve.driveToPose(new Pose2d(Meters.of(3), Meters.of(3),
                                                                  Rotation2d.fromDegrees(180))));
+        driverXbox.leftTrigger().whileTrue(robot.shooter.Shoot());
 
     }
 }
